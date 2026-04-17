@@ -1,8 +1,21 @@
-# İçe Aktarma
+
+from flask import Flask, render_template, request, url_for
+
+app = Flask(__name__)
+# Vercel'in uygulamayı bulabilmesi için bu satır çok önemli
+app.debug = True
+app = app
+
+
+
+
+
+
 from flask import Flask, render_template, request, url_for
 
 
 app = Flask(__name__)
+app = app
 
 def result_calculate(size, lights, device):
     # Elektrikli cihazların enerji tüketimini hesaplamaya olanak tanıyan değişkenler
@@ -60,3 +73,4 @@ def submit_form():
                            )
 
 app.run(debug=True)
+
